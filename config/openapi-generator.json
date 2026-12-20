@@ -5,7 +5,7 @@
   "enumUnknownDefaultCase": false,
   "gemAuthor": "ReplyNodes",
   "gemAuthorEmail": "support@replynodes.com",
-  "gemDescription": "Ruby client for the ReplyNodes read-only data API",
+  "gemDescription": "Ruby client for the ReplyNodes data API",
   "gemHomepage": "https://replynodes.com",
   "gemLicense": "MIT",
   "gemName": "replynodes",
