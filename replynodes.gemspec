@@ -8,7 +8,7 @@ Gem::Specification.new do |spec|
   spec.authors = ["ReplyNodes"]
   spec.email = ["support@replynodes.com"]
   spec.summary = "ReplyNodes Ruby SDK"
-  spec.description = "Ruby client for the authenticated, read-only ReplyNodes API."
+  spec.description = "Ruby client for the authenticated ReplyNodes API."
   spec.homepage = "https://replynodes.com"
   spec.license = "MIT"
   spec.required_ruby_version = ">= 3.0"
